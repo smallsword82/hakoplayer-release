@@ -9,17 +9,16 @@ Android TV box ve telefonlar için IPTV oynatıcı — tek APK.
 
 ## İndir
 
+**Downloader kodu: `9416154`**
+
 [HakoPlayer.apk](https://github.com/smallsword82/hakoplayer-release/raw/main/HakoPlayer.apk)
 
 ### TV box'a Downloader ile kurulum
 
 1. Box'ta Play Store'dan **Downloader** uygulamasını kurun.
 2. Ayarlar › Güvenlik bölümünden Downloader'a "bilinmeyen kaynaklardan yükleme" izni verin.
-3. Downloader'ın adres kutusuna şunu yazıp **Go**'ya basın:
-
-   ```
-   https://github.com/smallsword82/hakoplayer-release/raw/main/HakoPlayer.apk
-   ```
+3. Downloader'ın adres kutusuna **`9416154`** kodunu yazıp **Go**'ya basın.
+   (Kod çalışmazsa tam adresi yazın: `https://github.com/smallsword82/hakoplayer-release/raw/main/HakoPlayer.apk`)
 
 4. İnen dosyayı **Kur**.
 
